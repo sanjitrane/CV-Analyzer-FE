@@ -1,0 +1,1 @@
+export const baseURL = "https://cv-analyzer-be.onrender.com/api";
