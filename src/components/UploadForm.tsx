@@ -7,7 +7,7 @@ export const UploadForm = () => {
       <h1 className="text-xl font-semibold">Upload your CV</h1>
       <input
         type="file"
-        accept=".pdf,.doc,.docx"
+        accept=".doc,.docx"
         onChange={(e) => handleFileSelect(e.target.files?.[0] || null)}
       />
       {file && (
